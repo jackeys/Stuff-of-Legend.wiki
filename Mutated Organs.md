@@ -1,6 +1,10 @@
-Legendary animals and insects drop mutated organs. The following mutated organs are available:
+Legendary animals and insects drop mutated organs. These are food items that provide a powerful special effect for 1 hour. They are highly irradiated, but they can be cooked to reduce the radiation taken when they are consumed. 
 
-# Animals
+There can only be one of each effects active at a time, but there is no limit to how many of the different effects can be used at once. If another item with the same effect is consumed, it will restart the 1 hour timer for the effect. Raw and cooked versions of an organ use the same effect, and will therefore not stack.
+
+# Types and Effects
+
+## Animals
 
 Organ                    | Effect
 ------------------------ | --------------------------------------------------
@@ -10,7 +14,7 @@ Mutated Adrenal Gland    | Regenerate AP faster for 1 hour
 Mutated Muscle Tissue    | Reduce weapon spread and power attack AP cost for 1 hour
 Mutated Eye              | Increased VATS accuracy and critical hit damage for 1 hour
 
-# Insects
+## Insects
 
 Organ                    | Effect
 ------------------------ | --------------------------------------------------
