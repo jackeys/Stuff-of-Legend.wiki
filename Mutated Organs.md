@@ -14,6 +14,7 @@ Mutated Adrenal Gland    | Regenerate AP faster for 1 hour
 Mutated Muscle Tissue    | Reduce weapon spread and power attack AP cost for 1 hour
 Mutated Eye              | Increased VATS accuracy and critical hit damage for 1 hour
 Mutated Pheromone Gland  | Attract more legendary enemies for 1 hour
+Mutated Bile             | Use at an Armor Workbench to permanently remove the negative effect of a [trinket](Trinkets)
 
 ## Insects
 
