@@ -1,4 +1,12 @@
-Trinkets are dropped by legendary feral ghouls. They occupy the ring slot, allowing them to be worn in addition to most other armor, and have both a legendary effect and a negative effect. The legendary effect can be any effect that is able to apply to any piece of armor, but not any of the effects that can only apply to the legs or chest.
+Trinkets are dropped by legendary feral ghouls. They occupy uncommonly used armor slots, allowing them to be worn in addition to most other armor, and have both a legendary effect and a negative effect. The legendary effect can be any effect that is able to apply to any piece of armor, but not any of the effects that can only apply to the legs or chest.
+
+# Types of Trinkets
+
+Type               | Armor Slot
+------------------ | ----------
+Ring               | Ring (51)
+Locket             | Neck (50)
+Pocket Watch       | Unnamed (56), often used for shoulder harnesses and bandoliers
 
 # Negative Effects
 
